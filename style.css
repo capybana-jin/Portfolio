@@ -6,3 +6,12 @@
 .topbar .brand-logo{filter:brightness(0) invert(1)}
 .footer .brand-logo{width:96px;height:28px;max-height:28px;filter:brightness(0) invert(1)}
 @media(max-width:560px){.brand-logo,.footer .brand-logo{width:88px;height:26px;max-height:26px}}
+
+/* Verified CAPYBANA identity and WHO CARES project card */
+.topbar .brand-logo{display:block;width:116px;height:auto;max-height:31px;object-fit:contain}
+.footer .brand-logo{display:block;width:108px;height:auto;max-height:29px;object-fit:contain}
+.visual-who{background:#3b332c}
+.visual-who .who-card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.visual-who .visual-index,.visual-who .visual-caption{background:rgba(23,27,32,.72);padding:6px 8px}
+.project-who .project-cta{font:9px var(--mono);letter-spacing:.08em;white-space:nowrap}
+@media(max-width:560px){.topbar .brand-logo{width:104px;max-height:28px}.footer .brand-logo{width:100px}}
