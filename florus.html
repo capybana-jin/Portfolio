@@ -93,6 +93,32 @@
 @media(max-width:800px){.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.character-art,.character-full .character-art{height:430px}.character-lightbox-inner{padding:60px 0 24px}.character-lightbox img{height:min(100vh,980px);max-height:none}}
 @media(max-width:560px){.character-grid{grid-template-columns:1fr}.character-art,.character-full .character-art{height:min(125vw,520px)}.character-lightbox{padding:0}.character-lightbox-inner{padding:58px 0 18px;min-height:100vh}.character-lightbox-art{padding-bottom:20px}.character-lightbox img{width:auto;height:min(88vh,900px);max-width:100%;max-height:none;transform:none}.character-lightbox-art:after{height:30%}.character-lightbox-details{padding:16px 6vw 28px}.character-lightbox-details{padding-top:16px}.character-lightbox-details p{font-size:12px}}
 
+ 
+/* Character detail redesign: editorial three-column profile */
+.character-lightbox{padding:28px;display:flex;align-items:center;justify-content:center}
+.character-lightbox-inner{width:min(1500px,100%);max-width:1500px;max-height:calc(100vh - 56px);margin:auto;padding:0;overflow:auto}
+.character-detail-layout{--character-accent:#c5a56a;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.82fr) minmax(0,1fr);align-items:stretch;min-height:min(780px,calc(100vh - 56px));background:#172631;border:1px solid rgba(255,255,255,.14);overflow:hidden}
+.character-detail-portrait,.character-detail-fullbody{position:relative;min-width:0;min-height:640px;background:radial-gradient(ellipse at 50% 42%,color-mix(in srgb,var(--character-accent) 35%,#253442),#172631 72%);overflow:hidden}
+.character-detail-portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 70%,#172631 100%);pointer-events:none}
+.character-detail-portrait img{width:100%;height:100%;min-height:640px;object-fit:cover;object-position:center 18%;transform:scale(1.65);transform-origin:50% 20%;filter:drop-shadow(0 20px 32px rgba(0,0,0,.2))}
+.character-detail-portrait span,.character-detail-fullbody>span{position:absolute;top:22px;left:24px;z-index:2;font:9px var(--mono);letter-spacing:.16em;color:rgba(255,255,255,.56)}
+.character-detail-fullbody{display:flex;align-items:center;justify-content:center;padding:52px 14px 22px;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--character-accent) 24%,#253442),#172631 72%)}
+.character-detail-fullbody img{display:block;width:100%;height:100%;min-height:560px;max-height:calc(100vh - 130px);object-fit:contain;object-position:center;filter:drop-shadow(0 18px 28px rgba(0,0,0,.22))}
+.character-lightbox-details{align-self:center;width:100%;max-width:none;padding:70px 30px 46px;background:transparent;color:#fff;text-align:left}
+.character-lightbox-details .character-detail-eyebrow{display:block;font:9px var(--mono);letter-spacing:.16em;color:var(--character-accent);text-align:left}
+.character-detail-kicker{margin:24px 0 8px!important;font:9px var(--mono)!important;letter-spacing:.15em;color:rgba(255,255,255,.48)!important}
+.character-lightbox-details h3{margin:0 0 28px;font-size:clamp(28px,3vw,44px);line-height:1.12;color:#fff;text-align:left;word-break:keep-all}
+.character-detail-facts{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)}
+.character-detail-facts>div{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.character-detail-facts>div:last-child{border-bottom:0}
+.character-detail-facts small,.character-detail-concept>small{font:8px var(--mono);letter-spacing:.12em;color:rgba(255,255,255,.48)}
+.character-detail-facts b{font-size:12px;font-weight:500;color:#fff}
+.character-detail-concept{margin-top:30px}
+.character-detail-concept>small{display:block;color:var(--character-accent);font-weight:700}
+.character-detail-concept p{margin:12px 0 0;font-size:12px;line-height:2;color:rgba(255,255,255,.82);text-align:left}
+@media(max-width:1050px){.character-lightbox{padding:16px}.character-detail-layout{grid-template-columns:1fr 1fr}.character-detail-portrait{min-height:460px;grid-row:1}.character-detail-portrait img{min-height:460px}.character-lightbox-details{grid-column:2;grid-row:1;padding:64px 28px 35px}.character-detail-fullbody{grid-column:1/-1;min-height:480px}.character-detail-fullbody img{min-height:430px;max-height:65vh}}
+@media(max-width:620px){.character-lightbox{padding:0}.character-lightbox-inner{max-height:100vh}.character-detail-layout{display:flex;flex-direction:column}.character-detail-portrait{min-height:440px;height:58vh;max-height:580px}.character-detail-portrait img{min-height:440px;transform:scale(1.45)}.character-detail-portrait:after{background:linear-gradient(180deg,transparent 72%,#172631 100%)}.character-lightbox-details{padding:30px 24px 36px}.character-detail-kicker{margin-top:10px!important}.character-lightbox-details h3{font-size:34px;margin-bottom:22px}.character-detail-fullbody{min-height:520px;padding:50px 18px 20px}.character-detail-fullbody img{min-height:470px;max-height:75vh}.character-lightbox-close{top:14px;right:14px;width:42px;height:42px}}
+
 </style>
 </head>
 <body>
@@ -146,9 +172,9 @@
 <section class="section wrap" id="characters">
 <div class="section-head"><div><p class="eyebrow">04 / CHARACTER DESIGN</p><h2>HEROES IN<br><em>RESONANCE.</em></h2></div><p>꽃의 상징과 캐릭터의 서사를 결합한 주요 인물 디자인. 완성된 캐릭터 디자인과 초기 구상에서 발전한 디자인 과정을 구분해 보여줍니다.</p></div>
 <div class="character-grid">
-<article class="character character-zoom" tabindex="0" role="button" aria-label="벨라 캐릭터 원화 크게 보기" data-character-name="벨라 · BELLA" data-character-flower="01 / PURPLE DATURA" data-character-description="독말풀과 약제사의 이미지를 결합한 캐릭터. 달토끼 모티프와 절구·절구공이를 전투 무기로 재해석해 약제사의 정체성을 전투 디자인으로 확장했습니다."><div class="character-name"><h3>벨라 · BELLA</h3></div><div class="character-art"><img class="character-image" src="assets/florus-characters/bella/%EB%B2%A8%EB%9D%BC%20%EC%88%98%EC%A0%95.png" alt="벨라 캐릭터 최종 디자인"></div></article>
-<article class="character character-zoom" tabindex="0" role="button" aria-label="카엘 캐릭터 원화 크게 보기" data-character-name="카엘 · KAEL" data-character-flower="02 / FIVE-LEAF CLOVER" data-character-description="네잎클로버의 상징과 사기꾼의 이미지를 결합한 캐릭터. 사제의 복식과 금빛 장식, 뱀의 상징을 활용해 축복과 욕망이 공존하는 인상을 구성했습니다."><div class="character-name"><h3>카엘 · KAEL</h3></div><div class="character-art"><img class="character-image" src="assets/florus-characters/kael/%EC%B9%B4%EC%97%98%20%EC%88%98%EC%A0%95.png" alt="카엘 캐릭터 최종 디자인"></div></article>
-<article class="character character-zoom" tabindex="0" role="button" aria-label="루나 캐릭터 원화 크게 보기" data-character-name="루나 · LUNA" data-character-flower="03 / EVENING PRIMROSE" data-character-description="초기 디자인을 중세 판타지 세계관에 맞춰 의상과 장비를 재구성한 리디자인 과정. 애기달맞이꽃 수호신과 융합한 검사라는 설정을 바탕으로, 작은 체구와 대비되는 큰 무기 실루엣을 강조했습니다."><div class="character-name"><h3>루나 · LUNA</h3></div><div class="character-art"><img class="character-image luna-image" src="assets/florus-characters/luna/%EB%A3%A8%EB%82%98.png" alt="루나 캐릭터 리디자인"></div></article>
+<article class="character character-zoom" tabindex="0" role="button" aria-label="벨라 캐릭터 원화 크게 보기" data-character-name="벨라 · BELLA" data-character-flower="독말풀 · PURPLE DATURA" data-character-role="약제사" data-character-attribute="POISON" data-character-color="#a65b91" data-character-description="독말풀과 약제사의 이미지를 결합한 캐릭터. 달토끼 모티프와 절구·절구공이를 전투 무기로 재해석해 약제사의 정체성을 전투 디자인으로 확장했습니다."><div class="character-name"><h3>벨라 · BELLA</h3></div><div class="character-art"><img class="character-image" src="assets/florus-characters/bella/%EB%B2%A8%EB%9D%BC%20%EC%88%98%EC%A0%95.png" alt="벨라 캐릭터 최종 디자인"></div></article>
+<article class="character character-zoom" tabindex="0" role="button" aria-label="카엘 캐릭터 원화 크게 보기" data-character-name="카엘 · KAEL" data-character-flower="다섯잎클로버 · FIVE-LEAF CLOVER" data-character-role="사기꾼" data-character-attribute="GOLDEN BLESSING" data-character-color="#66843b" data-character-description="네잎클로버의 상징과 사기꾼의 이미지를 결합한 캐릭터. 사제의 복식과 금빛 장식, 뱀의 상징을 활용해 축복과 욕망이 공존하는 인상을 구성했습니다."><div class="character-name"><h3>카엘 · KAEL</h3></div><div class="character-art"><img class="character-image" src="assets/florus-characters/kael/%EC%B9%B4%EC%97%98%20%EC%88%98%EC%A0%95.png" alt="카엘 캐릭터 최종 디자인"></div></article>
+<article class="character character-zoom" tabindex="0" role="button" aria-label="루나 캐릭터 원화 크게 보기" data-character-name="루나 · LUNA" data-character-flower="애기달맞이꽃 · EVENING PRIMROSE" data-character-role="검사" data-character-attribute="BLOOM" data-character-color="#c58d4b" data-character-description="초기 디자인을 중세 판타지 세계관에 맞춰 의상과 장비를 재구성한 리디자인 과정. 애기달맞이꽃 수호신과 융합한 검사라는 설정을 바탕으로, 작은 체구와 대비되는 큰 무기 실루엣을 강조했습니다."><div class="character-name"><h3>루나 · LUNA</h3></div><div class="character-art"><img class="character-image luna-image" src="assets/florus-characters/luna/%EB%A3%A8%EB%82%98.png" alt="루나 캐릭터 리디자인"></div></article>
 </div></section>
 <section class="section wrap">
 <div class="section-head"><div><p class="eyebrow">05 / DESIGN PROCESS</p><h2>FROM IDEA<br><em>TO IDENTITY.</em></h2></div><p>세계관의 핵심 규칙을 먼저 정리하고, 꽃의 형태와 상징을 캐릭터의 시각 언어로 번역하는 흐름으로 작업을 전개했습니다.</p></div>
@@ -180,29 +206,49 @@
 <div class="character-lightbox" id="characterLightbox" aria-hidden="true">
   <div class="character-lightbox-inner" role="dialog" aria-modal="true" aria-label="캐릭터 상세 정보">
     <button class="character-lightbox-close" type="button" aria-label="닫기">×</button>
-    <div class="character-lightbox-art"><img src="" alt=""></div>
-    <div class="character-lightbox-details"><small></small><h3></h3><p></p></div>
+    <div class="character-detail-layout">
+      <div class="character-detail-portrait"><span>CHARACTER PORTRAIT</span><img class="character-portrait-image" src="" alt=""></div>
+      <div class="character-lightbox-details">
+        <small class="character-detail-eyebrow"></small>
+        <p class="character-detail-kicker">FLORUS / CHARACTER PROFILE</p>
+        <h3></h3>
+        <div class="character-detail-facts"><div><small>FLOWER MOTIF</small><b class="character-detail-flower"></b></div><div><small>ROLE</small><b class="character-detail-role"></b></div><div><small>ATTRIBUTE</small><b class="character-detail-attribute"></b></div></div>
+        <div class="character-detail-concept"><small>DESIGN CONCEPT</small><p></p></div>
+      </div>
+      <div class="character-detail-fullbody"><span>FINAL CHARACTER DESIGN</span><img class="character-fullbody-image" src="" alt=""></div>
+    </div>
   </div>
 </div>
 <script>
 (() => {
   const lightbox = document.getElementById('characterLightbox');
   if (!lightbox) return;
-  const preview = lightbox.querySelector('.character-lightbox-art img');
-  const flower = lightbox.querySelector('.character-lightbox-details small');
+  const portrait = lightbox.querySelector('.character-portrait-image');
+  const fullbody = lightbox.querySelector('.character-fullbody-image');
+  const flower = lightbox.querySelector('.character-detail-flower');
+  const role = lightbox.querySelector('.character-detail-role');
+  const attribute = lightbox.querySelector('.character-detail-attribute');
+  const eyebrow = lightbox.querySelector('.character-detail-eyebrow');
   const title = lightbox.querySelector('.character-lightbox-details h3');
-  const description = lightbox.querySelector('.character-lightbox-details p');
+  const description = lightbox.querySelector('.character-detail-concept p');
   const closeButton = lightbox.querySelector('.character-lightbox-close');
   let previousFocus = null;
   const openLightbox = (card) => {
     const artwork = card.querySelector('.character-image');
     if (!artwork) return;
     previousFocus = card;
-    preview.src = artwork.getAttribute('src');
-    preview.alt = artwork.alt;
+    const source = artwork.getAttribute('src');
+    portrait.src = source;
+    fullbody.src = source;
+    portrait.alt = artwork.alt + ' 확대 이미지';
+    fullbody.alt = artwork.alt + ' 전신 디자인';
     flower.textContent = card.dataset.characterFlower || '';
+    role.textContent = card.dataset.characterRole || '';
+    attribute.textContent = card.dataset.characterAttribute || '';
+    eyebrow.textContent = card.dataset.characterFlower || '';
     title.textContent = card.dataset.characterName || artwork.alt;
     description.textContent = card.dataset.characterDescription || '';
+    lightbox.style.setProperty('--character-accent', card.dataset.characterColor || '#c5a56a');
     lightbox.classList.add('is-open');
     lightbox.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -212,7 +258,8 @@
     lightbox.classList.remove('is-open');
     lightbox.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    preview.removeAttribute('src');
+    portrait.removeAttribute('src');
+    fullbody.removeAttribute('src');
     if (previousFocus) previousFocus.focus();
   };
   document.querySelectorAll('.character-zoom').forEach(card => {
