@@ -384,3 +384,16 @@ body{background:var(--bg);color:var(--text)}
 @media(max-width:560px){
   .game-window,.pandemic-screen{width:78%;min-height:175px}
 }
+
+
+/* FLORUS project thumbnail: three original character artworks */
+.visual-florus{isolation:isolate}
+.florus-heroes{position:absolute;inset:34px 7% 0;display:flex;align-items:flex-end;justify-content:center;gap:0;overflow:hidden}
+.florus-hero{position:relative;display:block;height:88%;width:31%;min-width:0;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 10px rgba(30,35,24,.18));transition:transform .35s cubic-bezier(.2,.75,.25,1)}
+.florus-hero.luna{z-index:3;transform:translateX(12%)}
+.florus-hero.bella{z-index:2;height:82%;transform:translateX(4%)}
+.florus-hero.kael{z-index:1;transform:translateX(-8%)}
+.project-card:hover .florus-hero.luna{transform:translate(12%,-5%) scale(1.035)}
+.project-card:hover .florus-hero.bella{transform:translate(4%,-5%) scale(1.035)}
+.project-card:hover .florus-hero.kael{transform:translate(-8%,-5%) scale(1.035)}
+@media(max-width:700px){.florus-heroes{inset:38px 2% 0}.florus-hero{height:80%;width:34%}.florus-hero.bella{height:75%}}
