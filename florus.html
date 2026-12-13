@@ -72,8 +72,8 @@
 .character-name small{font:9px var(--mono);letter-spacing:.1em;color:var(--gold)}
 .character-name h3{font-size:clamp(17px,2vw,23px);margin:0;color:var(--navy);white-space:nowrap}
 .character-art{height:clamp(360px,43vw,560px);padding:0;background:#e8ebef;border:1px solid #d7dce3;display:block}
-.character-zoom .character-image{width:100%;height:100%;object-fit:contain;object-position:center center;transform:none;transition:transform .35s ease,object-fit .35s ease}
-.character-zoom:hover .character-image,.character-zoom:focus-visible .character-image{object-fit:cover;object-position:center top;transform:scale(1.12);transform-origin:top center}
+.character-zoom .character-image{width:100%;height:100%;object-fit:contain;object-position:center center;transform:scale(1.15);transform-origin:center center;transition:transform .55s cubic-bezier(.22,.61,.36,1),filter .55s ease;will-change:transform}
+.character-zoom:hover .character-image,.character-zoom:focus-visible .character-image{transform:scale(1.23);transform-origin:center center;filter:contrast(1.025)}
 .character-info{display:none}
 .character-full{grid-column:auto;display:flex;padding:0;background:transparent;color:inherit}
 .character-full .character-art{height:clamp(360px,43vw,560px);width:100%;background:transparent;border:0}
@@ -83,15 +83,15 @@
 .character-lightbox-inner{position:relative;display:flex;flex-direction:column;align-items:center;width:min(100%,1450px);margin:0 auto;padding:54px 34px 34px;background:transparent;cursor:default;overflow:visible}
 .character-lightbox-art{position:relative;display:flex;justify-content:center;align-items:flex-start;width:100%;min-height:0;padding:0 0 0;background:transparent;isolation:isolate}
 .character-lightbox-art:after{content:"";position:absolute;z-index:1;left:0;right:0;bottom:-1px;height:28%;background:linear-gradient(to bottom,rgba(247,243,232,0),#f7f3e8 88%);pointer-events:none}
-.character-lightbox img{position:relative;z-index:0;display:block;width:auto;height:auto;max-width:100%;max-height:68vh;object-fit:contain;filter:none;transform:none}
+.character-lightbox img{position:relative;z-index:0;display:block;width:auto;height:auto;max-width:100%;max-height:82vh;object-fit:contain;filter:none;transform:none}
 .character-lightbox-details{position:relative;z-index:2;width:min(100%,1050px);margin:-1px auto 0;border-top:0;padding:22px 28px 28px;background:#f7f3e8;color:#193246}
 .character-lightbox-details small{font:10px var(--mono);letter-spacing:.13em;color:#a48650}
 .character-lightbox-details h3{font-size:clamp(26px,3.5vw,42px);margin:8px 0 12px;color:#193246}
 .character-lightbox-details p{font-size:14px;line-height:2;color:#526579;margin:0;max-width:950px}
 .character-lightbox-close{position:fixed;top:22px;right:26px;z-index:2;width:48px;height:48px;border:1px solid #f7f1dc;background:#f7f1dc;color:#193246;font-size:30px;line-height:1;cursor:pointer}
 .character-lightbox-close:hover{background:#e4c77a;border-color:#e4c77a;color:#193246}
-@media(max-width:800px){.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.character-art,.character-full .character-art{height:430px}.character-lightbox-inner{padding:60px 16px 24px}.character-lightbox img{transform:scale(1.25)}}
-@media(max-width:560px){.character-grid{grid-template-columns:1fr}.character-art,.character-full .character-art{height:min(125vw,520px)}.character-lightbox{padding:8px}.character-lightbox-inner{padding:58px 8px 18px;min-height:calc(100vh - 16px)}.character-lightbox-art{padding-bottom:20px}.character-lightbox img{max-width:100%;max-height:52vh;transform:none}.character-lightbox-art:after{height:24%}.character-lightbox-details{padding:16px 12px 20px}.character-lightbox-details{padding-top:16px}.character-lightbox-details p{font-size:12px}}
+@media(max-width:800px){.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.character-art,.character-full .character-art{height:430px}.character-lightbox-inner{padding:60px 16px 24px}.character-lightbox img{max-height:78vh}}
+@media(max-width:560px){.character-grid{grid-template-columns:1fr}.character-art,.character-full .character-art{height:min(125vw,520px)}.character-lightbox{padding:8px}.character-lightbox-inner{padding:58px 8px 18px;min-height:calc(100vh - 16px)}.character-lightbox-art{padding-bottom:20px}.character-lightbox img{max-width:100%;max-height:72vh;transform:none}.character-lightbox-art:after{height:24%}.character-lightbox-details{padding:16px 12px 20px}.character-lightbox-details{padding-top:16px}.character-lightbox-details p{font-size:12px}}
 
 </style>
 </head>
