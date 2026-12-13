@@ -14,3 +14,141 @@
 .visual-who .visual-index,.visual-who .visual-caption{background:rgba(23,27,32,.72);padding:6px 8px}
 .project-who .project-cta{font:9px var(--mono);letter-spacing:.08em;white-space:nowrap}
 @media(max-width:560px){.topbar .brand-logo{width:136px;max-height:38px}.footer .brand-logo{width:129px;max-height:37px}}
+
+
+/* CAPYBANA warm editorial portfolio redesign */
+:root{
+  --bg:#fff7c1;
+  --panel:#fffbe0;
+  --panel2:#f8edaa;
+  --line:#e4d89e;
+  --text:#30231f;
+  --muted:#78685e;
+  --accent:#d5ad35;
+  --accent2:#a9842a;
+}
+html{scroll-padding-top:82px}
+body{background:var(--bg);color:var(--text)}
+.topbar{
+  height:82px;
+  background:rgba(255,247,193,.94);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(14px);
+}
+.topbar .brand-logo{width:142px;height:auto;max-height:40px}
+.main-nav a{color:#76665c}
+.main-nav a:hover,.main-nav a.active{color:#9b7420}
+.availability{color:#76665c}
+.availability span{background:#c5a02f;box-shadow:0 0 10px rgba(197,160,47,.35)}
+.menu-toggle{border-color:#d8ca91;color:var(--text)}
+.hero{
+  min-height:690px;
+  grid-template-columns:1fr .9fr;
+  gap:56px;
+  padding-top:72px;
+  padding-bottom:86px;
+}
+.eyebrow{color:#8d6c25}
+.eyebrow-line{background:#b18b2d}
+.hero h1{
+  color:#30231f;
+  font-size:clamp(58px,7vw,100px);
+  line-height:1.02;
+  letter-spacing:-.055em;
+  margin-bottom:28px;
+}
+.hero h1 em,.section-heading h2 em,.about-copy h3 em,.contact h2 em{color:#8f6c20}
+.accent{color:#c49a2b}
+.hero-description{color:#78685e;line-height:1.95}
+.button-primary{background:#30231f;color:#fff7c1}
+.button-primary:hover{background:#594238}
+.text-link{color:#76665c}
+.text-link span{color:#9b7420}
+.hero-art{
+  height:440px;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+}
+.hero-logo-symbol{
+  position:relative;
+  z-index:1;
+  display:block;
+  width:min(76%,390px);
+  height:auto;
+  max-height:390px;
+  left:auto;
+  top:auto;
+  transform:none;
+  object-fit:contain;
+}
+.hero-signature{
+  position:absolute;
+  left:0;
+  bottom:30px;
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+  color:#30231f;
+}
+.hero-signature strong{font-size:16px;font-weight:600;letter-spacing:.02em}
+.hero-signature span{font-size:13px;color:#78685e}
+.hero-meta{
+  bottom:34px;
+  justify-content:flex-end;
+  color:#9a8b70;
+}
+.projects,.about{border-top:1px solid var(--line)}
+.section-heading h2{color:#30231f}
+.section-note{color:#78685e}
+.project-visual{border:1px solid #e1d49a}
+.project-card:hover .project-visual{border-color:#b18b2d}
+.visual-index,.visual-caption{color:#fff9df}
+.visual-florus{background:radial-gradient(circle at 50% 48%,#e8d98e 0,#c5c18a 36%,#7e8b69 100%)}
+.visual-tato{background:linear-gradient(135deg,#625044,#302923)}
+.visual-who{background:#c7b58d}
+.visual-2048{background:linear-gradient(135deg,#d9c98b,#a9b4a0)}
+.project-info h3{color:#30231f}
+.project-info p{color:#78685e}
+.project-arrow{color:#9b7420}
+.project-footnote{color:#9a8b70}
+.about-panel{
+  border:1px solid #e2d69f;
+  background:#fffbe0;
+}
+.about-stamp{border-color:#c4a34a;color:#94701f}
+.skill-list span{color:#66574d;border-color:#e4d89e}
+.contact{border-top:1px solid var(--line)}
+.contact>p:not(.eyebrow){color:#78685e}
+.contact small{color:#9a8b70}
+.footer{
+  border-top:1px solid var(--line);
+  color:#78685e;
+}
+.footer .brand{color:#30231f}
+.footer .brand-logo{width:132px;height:auto;max-height:38px}
+@media(max-width:850px){
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:62px;padding-bottom:100px}
+  .hero-art{height:330px;grid-row:2}
+  .hero-logo-symbol{width:min(58%,300px);max-height:300px}
+  .hero-signature{bottom:30px}
+  .hero-meta{bottom:34px}
+}
+@media(max-width:560px){
+  .topbar{height:70px;background:rgba(255,247,193,.97)}
+  .topbar .brand-logo{width:126px;max-height:36px}
+  .main-nav{background:#fff7c1;border-bottom:1px solid var(--line)}
+  .hero{padding-top:56px;padding-bottom:120px;gap:18px}
+  .hero h1{font-size:clamp(48px,13vw,72px);line-height:1.04}
+  .hero-art{height:260px}
+  .hero-logo-symbol{width:min(64%,250px);max-height:250px}
+  .hero-signature{bottom:28px}
+  .hero-signature strong{font-size:14px}
+  .hero-signature span{font-size:11px}
+  .hero-meta{bottom:31px;font-size:8px}
+  .footer .brand-logo{width:122px;max-height:35px}
+}
