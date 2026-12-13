@@ -152,3 +152,18 @@ body{background:var(--bg);color:var(--text)}
   .hero-meta{bottom:31px;font-size:8px}
   .footer .brand-logo{width:122px;max-height:35px}
 }
+
+
+/* Keep the main navigation visible while scrolling */
+.site-shell{padding-top:82px}
+.topbar{
+  position:fixed;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1600px,100%);
+  z-index:100;
+}
+@media(max-width:560px){
+  .site-shell{padding-top:70px}
+}
