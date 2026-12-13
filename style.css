@@ -2,15 +2,15 @@
 
 /* CAPYBANA official horizontal lockup: source artwork preserved; white variant used on dark background. */
 .brand{gap:0;letter-spacing:0}
-.brand-logo{display:block;width:134px;height:auto;max-height:36px;object-fit:contain}
+.brand-logo{display:block;width:154px;height:auto;max-height:41px;object-fit:contain}
 .topbar .brand-logo,.footer .brand-logo{filter:none}
-@media(max-width:560px){.brand-logo{width:118px;max-height:33px}}
+@media(max-width:560px){.brand-logo{width:136px;max-height:38px}}
 
 /* Verified CAPYBANA identity and WHO CARES project card */
-.topbar .brand-logo{display:block;width:134px;height:auto;max-height:36px;object-fit:contain}
-.footer .brand-logo{display:block;width:122px;height:auto;max-height:34px;object-fit:contain}
+.topbar .brand-logo{display:block;width:154px;height:auto;max-height:41px;object-fit:contain}
+.footer .brand-logo{display:block;width:140px;height:auto;max-height:39px;object-fit:contain}
 .visual-who{background:#3b332c}
 .visual-who .who-card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .visual-who .visual-index,.visual-who .visual-caption{background:rgba(23,27,32,.72);padding:6px 8px}
 .project-who .project-cta{font:9px var(--mono);letter-spacing:.08em;white-space:nowrap}
-@media(max-width:560px){.topbar .brand-logo{width:118px;max-height:33px}.footer .brand-logo{width:112px;max-height:32px}}
+@media(max-width:560px){.topbar .brand-logo{width:136px;max-height:38px}.footer .brand-logo{width:129px;max-height:37px}}
